@@ -1,0 +1,28 @@
+The HTML creates a product card that displays:
+
+ The product name.
+ The product price.
+ A set of color swatches, each represented as a circular button.
+
+Each swatch button has hidden data:
+
+ The background color it represents. The price associated with that color.
+
+One swatch (usually red) is marked as the default selected option, showing a checkmark.
+
+CSS 
+
+The CSS defines how everything looks:
+
+ The product card has padding, rounded corners, centered content, and a smooth background-color transition. The swatches are circular buttons with their background colors defined individually.
+ When a swatch is selected (via an `active` class), it becomes slightly larger and shows a checkmark inside. The background color of the card starts as red (or any default you choose).
+
+ JavaScript 
+The JavaScript makes the interface dynamic:
+
+1. When the page loads, it connects to the swatches, product card, and price text.
+2. When a user clicks a swatch, the script:
+
+   - Reads the associated color and price from that button, Changes the background color of the product card to match,Updates the displayed price. Clears the checkmark and highlight from all other swatches. Adds the checkmark to the selected swatch and marks it as active.
+How It All Works Together
+ HTML gives the elements their roles and data., CSS defines how they should look and behave visually. JavaScript listens for user interaction and changes the appearance and content accordingly.

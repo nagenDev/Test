@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #eee;
+  font-family: sans-serif;
+}
+
+.product-card {
+  padding: 2rem;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  width: 250px;
+  transition: background-color 0.3s ease;
+}
+
+.product-card.red {
+  background-color: red;
+}
+
+.product-card.blue {
+  background-color: blue;
+}
+
+.product-card.green {
+  background-color: green;
+}
+
+.swatches {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  gap: 10px;
+}
+
+.swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 20px;
+  border: 2px solid white;
+  color: white;
+  background-color: transparent;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swatch:not(.active)::after {
+  content: '';
+}
+
+.swatch.active {
+  font-weight: bold;
+}
